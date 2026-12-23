@@ -27,7 +27,7 @@ export default function App() {
       <Navbar t={t} idioma={idioma} trocarIdioma={trocarIdioma} escuro={escuro} trocarTema={trocarTema} />
       <main>
         <Inicio t={t} />
-        <SobreMim />
+        <SobreMim idioma={idioma} />
         <Projetos />
         <Contato />
       </main>
