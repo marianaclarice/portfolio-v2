@@ -2,8 +2,8 @@ import { useEffect, useRef } from 'react'
 import { Asterisk } from 'lucide-react'
 
 const itens = [
-  { chave: 'identidade', angulo: 233, raio: 1.06 },
-  { chave: 'social', angulo: 309, raio: 1 },
+  { chave: 'analise', angulo: 233, raio: 1.06 },
+  { chave: 'desenvolvimento', angulo: 309, raio: 1 },
   { chave: 'design', angulo: 92, raio: 0.82 },
 ]
 

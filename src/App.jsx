@@ -28,8 +28,8 @@ export default function App() {
       <main>
         <Inicio t={t} />
         <SobreMim idioma={idioma} />
-        <Projetos />
-        <Contato />
+        <Projetos idioma={idioma} />
+        <Contato idioma={idioma} />
       </main>
     </div>
   )

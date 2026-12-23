@@ -34,10 +34,10 @@ export const textosSobre = {
       },
     ],
   },
-  en: {
+    en: {
     saudacao: 'hello world! I am',
     nome: 'Mariana Clarice.',
-    bio: 'Estudante de Análise e Desenvolvimento de Sistemas com uma forte queda por design. Lorem ipsum sit dolor amet lorem ipsum sit dolor amet lorem ipsum sit dolor amet lorem ipsum sit dolor amet.',
+    bio: 'Systems Analysis and Development student with a soft spot for design.',
     idiomas: 'Languages',
     stack: 'Tech stack',
     formacao: 'Education and experience',
@@ -50,22 +50,22 @@ export const textosSobre = {
     niveis: ['Beginner', 'Elementary', 'Intermediate', 'Upper intermediate', 'Advanced', 'Proficient'],
     experiencias: [
       {
+        titulo: 'Aponti Software Development Residency',
+        local: 'Consórcio Recife Ambiental',
+        periodo: '2026',
+        descricao: 'Worked in the front-end squad, developing a mobile app and a web dashboard for internal management.',
+      },
+      {
         titulo: 'Systems Analysis and Development',
         local: 'IFPE',
         periodo: '2025 - present',
-        descricao: 'Sample text: tell what you study and which projects you built in the course.',
+        descricao: 'Degree with hands-on systems development since the first semester and coursework in Artificial Intelligence and Machine Learning.',
       },
       {
-        titulo: 'Sample role',
-        local: 'Sample Company',
-        periodo: '2025',
-        descricao: 'Sample text: describe your tasks, the technologies used and one result.',
-      },
-      {
-        titulo: 'Sample project',
-        local: 'Sample Organization',
-        periodo: '2024',
-        descricao: 'Sample text: explain the project goal and your role in it.',
+        titulo: 'Systems Analysis and Development',
+        local: 'Uninassau',
+        periodo: '2023 - 2024',
+        descricao: 'Initial studies in software development, covering programming logic, object-oriented programming, database modeling and software engineering.',
       },
     ],
   },
